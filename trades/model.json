@@ -6,8 +6,8 @@
   "position": 4.0,
   "other": 0.5
  },
- "n_trades": 310,
- "n_dataset": 313,
+ "n_trades": 309,
+ "n_dataset": 312,
  "date_range": [
   "2019-03-13",
   "2026-11-10"
@@ -348,7 +348,7 @@
   "within_range": 0.6551724137931034,
   "spearman": 0.639295084264087
  },
- "baseline_median_abs_log": 0.6137816574695263,
+ "baseline_median_abs_log": 0.6249080622608876,
  "xbar": {
   "quality": -0.11833994954285743,
   "age_dev": 0.9697779862746628,
