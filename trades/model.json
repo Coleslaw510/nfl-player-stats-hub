@@ -13,24 +13,24 @@
   "2026-11-10"
  ],
  "coef": {
-  "const": 4.9178,
-  "quality": 0.3088,
+  "const": 4.8572,
+  "quality": 0.3048,
   "age_dev": -0.0369,
-  "cap": 1.1019,
-  "rookie": 0.1029,
-  "control": 0.1433,
-  "expiring": 0.1194,
-  "pedigree": 0.1382,
-  "pos_QB": 0.0946,
-  "pos_RB": 0.1044,
-  "pos_WR": 0.1219,
-  "pos_TE": 0.1134,
-  "pos_OL": -0.0171,
-  "pos_EDGE": -0.0478,
-  "pos_IDL": 0.0755,
-  "pos_LB": -0.3312,
-  "pos_CB": -0.0827,
-  "pos_S": -0.031
+  "cap": 1.14,
+  "rookie": 0.1015,
+  "control": 0.1571,
+  "expiring": 0.1515,
+  "pedigree": 0.132,
+  "pos_QB": 0.0918,
+  "pos_RB": 0.1108,
+  "pos_WR": 0.1265,
+  "pos_TE": 0.1166,
+  "pos_OL": -0.0088,
+  "pos_EDGE": -0.0498,
+  "pos_IDL": 0.0782,
+  "pos_LB": -0.3225,
+  "pos_CB": -0.1077,
+  "pos_S": -0.0351
  },
  "star": {
   "q_lo": 55,
@@ -53,88 +53,88 @@
    "LB": 0.6,
    "RB": 0.4
   },
-  "k": 0.2582,
-  "n_eff": 9.95,
-  "k_raw": 0.2842,
-  "max_multiplier": 1.295
+  "k": 0.235,
+  "n_eff": 9.51,
+  "k_raw": 0.2598,
+  "max_multiplier": 1.265
  },
  "star_backtest": {
   "before": {
    "loo": {
-    "median_miss": 1.634,
+    "median_miss": 1.647,
     "within_x2": 0.66
    },
    "time_split": {
-    "median_miss": 1.669,
+    "median_miss": 1.681,
     "within_x2": 0.655
    },
    "big_trades_1500plus": {
     "n": 17,
-    "median_ratio_actual_over_pred": 1.731,
-    "median_miss": 1.731,
+    "median_ratio_actual_over_pred": 1.687,
+    "median_miss": 1.687,
     "within_x2": 0.588
    },
    "high_quality_prime": {
     "n": 20,
-    "median_ratio_actual_over_pred": 0.879,
-    "median_miss": 1.631,
+    "median_ratio_actual_over_pred": 0.893,
+    "median_miss": 1.605,
     "within_x2": 0.85
    },
    "star_tier_over_half": {
-    "n": 18,
-    "median_ratio_actual_over_pred": 1.101,
-    "median_miss": 1.537,
-    "within_x2": 0.722
+    "n": 17,
+    "median_ratio_actual_over_pred": 1.059,
+    "median_miss": 1.581,
+    "within_x2": 0.706
    },
    "depth_under_300": {
     "n": 184,
-    "median_ratio_actual_over_pred": 0.751,
-    "median_miss": 1.615,
-    "within_x2": 0.696
+    "median_ratio_actual_over_pred": 0.755,
+    "median_miss": 1.631,
+    "within_x2": 0.701
    },
    "recent_2025plus": {
     "n": 87,
-    "median_ratio_actual_over_pred": 1.178,
-    "median_miss": 1.633,
-    "within_x2": 0.609
+    "median_ratio_actual_over_pred": 1.177,
+    "median_miss": 1.647,
+    "within_x2": 0.621
    }
   },
   "after": {
    "loo": {
-    "median_miss": 1.642,
-    "within_x2": 0.667
+    "median_miss": 1.643,
+    "within_x2": 0.663
    },
    "time_split": {
-    "median_miss": 1.669,
+    "median_miss": 1.681,
     "within_x2": 0.655
    },
    "big_trades_1500plus": {
     "n": 17,
-    "median_ratio_actual_over_pred": 1.606,
-    "median_miss": 1.606,
+    "median_ratio_actual_over_pred": 1.619,
+    "median_miss": 1.619,
     "within_x2": 0.706
    },
    "high_quality_prime": {
     "n": 20,
-    "median_ratio_actual_over_pred": 0.754,
-    "median_miss": 1.554,
+    "median_ratio_actual_over_pred": 0.746,
+    "median_miss": 1.583,
     "within_x2": 0.8
    },
    "star_tier_over_half": {
-    "n": 18,
-    "median_ratio_actual_over_pred": 0.865,
+    "n": 17,
+    "median_ratio_actual_over_pred": 0.871,
     "median_miss": 1.554,
-    "within_x2": 0.722
+    "within_x2": 0.706
    },
    "depth_under_300": {
     "n": 184,
-    "median_ratio_actual_over_pred": 0.751,
-    "median_miss": 1.615,
-    "within_x2": 0.696
+    "median_ratio_actual_over_pred": 0.755,
+    "median_miss": 1.631,
+    "within_x2": 0.701
    },
    "recent_2025plus": {
     "n": 87,
-    "median_ratio_actual_over_pred": 1.175,
+    "median_ratio_actual_over_pred": 1.098,
     "median_miss": 1.684,
     "within_x2": 0.632
    }
@@ -146,17 +146,17 @@
    "player": "Jordan Davis",
    "group": "IDL",
    "actual": 2055,
-   "before": 690,
-   "after": 711,
-   "tier": 0.1
+   "before": 682,
+   "after": 693,
+   "tier": 0.06
   },
   {
    "date": "2026-10-29",
    "player": "Jeffery Simmons",
    "group": "IDL",
    "actual": 2739,
-   "before": 1698,
-   "after": 2081,
+   "before": 1733,
+   "after": 2076,
    "tier": 0.85
   },
   {
@@ -164,8 +164,8 @@
    "player": "A.J. Brown",
    "group": "WR",
    "actual": 1344,
-   "before": 1527,
-   "after": 2140,
+   "before": 1580,
+   "after": 2167,
    "tier": 1.0
   },
   {
@@ -173,8 +173,8 @@
    "player": "Jonathan Greenard",
    "group": "EDGE",
    "actual": 996,
-   "before": 786,
-   "after": 1031,
+   "before": 781,
+   "after": 996,
    "tier": 1.0
   },
   {
@@ -182,8 +182,8 @@
    "player": "Dexter Lawrence",
    "group": "IDL",
    "actual": 1787,
-   "before": 699,
-   "after": 794,
+   "before": 715,
+   "after": 801,
    "tier": 0.54
   },
   {
@@ -191,8 +191,8 @@
    "player": "Jaylen Waddle",
    "group": "WR",
    "actual": 2232,
-   "before": 1039,
-   "after": 1236,
+   "before": 1072,
+   "after": 1252,
    "tier": 0.76
   },
   {
@@ -200,26 +200,17 @@
    "player": "Trent McDuffie",
    "group": "CB",
    "actual": 2715,
-   "before": 1093,
-   "after": 1341,
+   "before": 1097,
+   "after": 1308,
    "tier": 0.98
-  },
-  {
-   "date": "2025-05-07",
-   "player": "George Pickens",
-   "group": "WR",
-   "actual": 780,
-   "before": 1143,
-   "after": 1314,
-   "tier": 0.52
   },
   {
    "date": "2025-03-09",
    "player": "D.K. Metcalf",
    "group": "WR",
    "actual": 909,
-   "before": 2001,
-   "after": 2623,
+   "before": 2091,
+   "after": 2684,
    "tier": 0.94
   },
   {
@@ -227,8 +218,8 @@
    "player": "Aaron Rodgers",
    "group": "QB",
    "actual": 1965,
-   "before": 1588,
-   "after": 1588,
+   "before": 1648,
+   "after": 1648,
    "tier": 0.0
   },
   {
@@ -236,8 +227,8 @@
    "player": "Christian McCaffrey",
    "group": "RB",
    "actual": 2445,
-   "before": 508,
-   "after": 508,
+   "before": 509,
+   "after": 509,
    "tier": 0.0
   },
   {
@@ -245,8 +236,8 @@
    "player": "A.J. Brown",
    "group": "WR",
    "actual": 2048,
-   "before": 2313,
-   "after": 2997,
+   "before": 2410,
+   "after": 3050,
    "tier": 1.0
   },
   {
@@ -254,8 +245,8 @@
    "player": "Tyreek Hill",
    "group": "WR",
    "actual": 3214,
-   "before": 2892,
-   "after": 3758,
+   "before": 3045,
+   "after": 3863,
    "tier": 1.0
   },
   {
@@ -263,8 +254,8 @@
    "player": "Deshaun Watson",
    "group": "QB",
    "actual": 4519,
-   "before": 4473,
-   "after": 5805,
+   "before": 4688,
+   "after": 5939,
    "tier": 1.0
   },
   {
@@ -272,8 +263,8 @@
    "player": "Davante Adams",
    "group": "WR",
    "actual": 2281,
-   "before": 2744,
-   "after": 3460,
+   "before": 2870,
+   "after": 3544,
    "tier": 0.9
   },
   {
@@ -281,8 +272,8 @@
    "player": "Von Miller",
    "group": "EDGE",
    "actual": 1653,
-   "before": 955,
-   "after": 955,
+   "before": 980,
+   "after": 980,
    "tier": 0.0
   },
   {
@@ -290,8 +281,8 @@
    "player": "Carson Wentz",
    "group": "QB",
    "actual": 1628,
-   "before": 1453,
-   "after": 1453,
+   "before": 1488,
+   "after": 1488,
    "tier": 0.0
   },
   {
@@ -299,8 +290,8 @@
    "player": "DeForest Buckner",
    "group": "EDGE",
    "actual": 1649,
-   "before": 1454,
-   "after": 1885,
+   "before": 1496,
+   "after": 1894,
    "tier": 1.0
   },
   {
@@ -308,7 +299,7 @@
    "player": "Stefon Diggs",
    "group": "WR",
    "actual": 2190,
-   "before": 1082,
+   "before": 1091,
    "after": 1191,
    "tier": 0.37
   },
@@ -317,8 +308,8 @@
    "player": "Jalen Ramsey",
    "group": "CB",
    "actual": 2884,
-   "before": 394,
-   "after": 394,
+   "before": 397,
+   "after": 397,
    "tier": 0.0
   },
   {
@@ -326,44 +317,44 @@
    "player": "Frank Clark",
    "group": "EDGE",
    "actual": 1871,
-   "before": 970,
-   "after": 1165,
+   "before": 978,
+   "after": 1156,
    "tier": 0.7
   }
  ],
  "stretch": {
   "mu": 5.6683,
-  "s": 1.2296
+  "s": 1.2236
  },
- "sigma_log": 0.7101,
- "weighted_r2": 0.44,
+ "sigma_log": 0.7035,
+ "weighted_r2": 0.45,
  "loo": {
   "n": 309,
-  "median_abs_log": 0.4958855356628007,
-  "median_ratio": 1.641951602159946,
-  "within_x1_5": 0.39158576051779936,
-  "within_x2": 0.6666666666666666,
-  "within_range": 0.686084142394822,
-  "spearman": 0.5599849108608476
+  "median_abs_log": 0.49646881081667615,
+  "median_ratio": 1.6429095910917628,
+  "within_x1_5": 0.3948220064724919,
+  "within_x2": 0.6634304207119741,
+  "within_range": 0.6763754045307443,
+  "spearman": 0.565231849129124
  },
  "time_split": {
   "train": "before 2025-03-01",
   "test": "2025-03-01 onward",
   "n": 87,
-  "median_abs_log": 0.5122787234485475,
-  "median_ratio": 1.66909025990576,
-  "within_x1_5": 0.3793103448275862,
+  "median_abs_log": 0.5194107510187598,
+  "median_ratio": 1.6810368085746143,
+  "within_x1_5": 0.3563218390804598,
   "within_x2": 0.6551724137931034,
   "within_range": 0.6551724137931034,
-  "spearman": 0.6326870057836222
+  "spearman": 0.639295084264087
  },
  "baseline_median_abs_log": 0.6249080622608876,
  "xbar": {
-  "quality": -0.12374038648500177,
+  "quality": -0.11833994954285743,
   "age_dev": 0.9697779862746628,
-  "cap": 0.4398589233415951,
+  "cap": 0.43891227582850634,
   "rookie": 0.3147317325163204,
-  "control": 1.5268488085191085,
+  "control": 1.5341031540249053,
   "expiring": 0.6457377260770166,
   "pedigree": -0.046702127032240956
  }
